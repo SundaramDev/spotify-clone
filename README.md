@@ -1,5 +1,9 @@
 #  Spotify Clone
 
+![Spotify Clone Homepage](Spotify.png)
+
+---
+
 **Spotify Clone** is a visually accurate, front-end only replica of Spotify’s web interface, built using **HTML** and **CSS**.  
 This project demonstrates your ability to design responsive layouts, mimic real-world UI/UX, and implement modern styling techniques without JavaScript.
 
